@@ -1,0 +1,26 @@
+module mux
+(
+  input  d0, d1,
+  input  sel,
+  output y
+);
+
+  assign y = sel ? d1 : d0;
+
+endmodule
+
+
+module and_gate_using_mux
+(
+  input  a, b,
+  output o
+);
+
+mux m(
+    .d0(1'b0),
+    .d1(b),
+    .sel(a),
+    .y(o)
+    );
+
+endmodule
