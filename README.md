@@ -1,2 +1,2 @@
 # systemverilog-learning
-Systemverilog exercises
+Simple projects for training in RTL and verification
